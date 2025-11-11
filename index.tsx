@@ -4,17 +4,7 @@ import { getDatabase, ref, set, onValue } from "firebase/database";
 import React, { useState, useEffect } from "react";
 import Speedometer, { Background, Arc, Needle, Progress, Marks,} from "react-native-cool-speedometer";
 
-const firebaseConfig = {
-  apiKey: "AIzaSyAMm8pc8kq2QgYxGM1Y9kFKHhmNEnw4Hl0",
-  authDomain: "nha-thong-minh-17c36.firebaseapp.com",
-  databaseURL:
-    "https://nha-thong-minh-17c36-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "nha-thong-minh-17c36",
-  storageBucket: "nha-thong-minh-17c36.firebasestorage.app",
-  messagingSenderId: "1044975561035",
-  appId: "1:1044975561035:web:8ce29f0da3fbdf0bc020ce",
-  measurementId: "G-LEY6EENLWD",
-};
+const firebaseConfig = { đường dẫn firebace};
 
 // --- Khởi tạo Firebase ---
 const app = initializeApp(firebaseConfig);
